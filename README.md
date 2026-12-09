@@ -58,3 +58,7 @@ This is **one landing page**. The `Explore`, `Artists`, `Music`, and `Shop` navi
 - Removed the extra hero footer strip, vinyl click hint, and video-banner overlay text.
 - Removed WATCH FILM and SAVE THE FILM controls; the poster-series animation remains embedded and loops automatically when visible.
 - Original images and both videos are included in `assets/`.
+
+
+## Shop images updated
+The Shop section now uses assets/loma-phone-cases.webp and assets/loma-logo-shirt.webp, both provided by the designer. Images subtly zoom (CSS scale) on hover; there is no extra Shop card click functionality. Keep the two WebP files in the assets/ folder.
