@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fffdf9">
+  <meta name="description" content="LOMA Records — a motion-driven visual tribute to the sounds, artists, and imagery of California soul.">
+  <title>LOMA RECORDS — The Sound of Soul</title>
+  <link rel="icon" href="assets/loma-logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=League+Spartan:wght@400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="LOMA Records — back to top"><img src="assets/loma-logo.webp" alt="Loma Records logo"></a>
+    <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+      <a href="#explore" data-nav>Explore</a>
+      <a href="#artists" data-nav>Artists</a>
+      <a href="#music" data-nav>Music</a>
+      <a href="#shop" data-nav>Shop</a>
+    </nav>
+    <div class="header-end">
+      <span class="header-period"><span class="live-dot"></span> LOS ANGELES, 1964—68</span>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="top" class="hero" aria-label="Home">
+      <div class="hero-grid texture">
+        <div class="hero-copy">
+          <div class="kicker hero-in"><span class="kicker-line"></span> IN THE GROOVE / VOL. 001</div>
+          <h1 class="hero-title hero-in"><span>THE SOUND</span><span>OF <em>SOUL.</em></span></h1>
+          <p class="hero-lead hero-in">A new spin on the golden era of <strong>LOMA Records</strong>.<br>West Coast rhythm. Timeless voices. Endless soul.</p>
+          <div class="hero-actions hero-in">
+            <a href="#explore" class="pill-button pill-dark">EXPLORE THE SOUND</a>
+            <a href="#poster" class="pill-button pill-dark">SEE THE POSTER SERIES</a>
+          </div>
+          <div class="hero-bottom hero-in"><span>SCROLL TO DISCOVER</span><span>45 RPM / CALIFORNIA SOUL</span></div>
+        </div>
+        <div class="hero-art" id="heroArt" aria-label="Rotating Loma vinyl record">
+          <div class="hero-orange-disk" aria-hidden="true"></div>
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <span class="floating-note note-a" aria-hidden="true">♪</span><span class="floating-note note-b" aria-hidden="true">♫</span><span class="floating-note note-c" aria-hidden="true">♬</span><span class="floating-note note-d" aria-hidden="true">♪</span>
+          <div class="vinyl-display">
+            <img class="hero-vinyl" id="heroVinyl" src="assets/loma-vinyl.webp" alt="Black Loma Records vinyl with orange label" draggable="false">
+          </div>
+          <div class="record-stamp" aria-hidden="true"><span>PUT YOUR</span><strong>SOUL</strong><span>ON REPEAT</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="The sound of soul — Loma Records">
+      <div class="marquee-track" aria-hidden="true">
+        <span>SOUL NEVER STOPS</span><i>✳</i><span>LOMA RECORDS</span><i>✳</i><span>THE SOUND OF L.A.</span><i>✳</i>
+        <span>SOUL NEVER STOPS</span><i>✳</i><span>LOMA RECORDS</span><i>✳</i><span>THE SOUND OF L.A.</span><i>✳</i>
+      </div>
+    </div>
+
+    <section id="explore" class="intro-section section-shell">
+      <div class="section-meta reveal"><span class="meta-num">01 / EXPLORE</span><span class="meta-line"></span><span class="meta-last">A LABEL WITH A RHYTHM</span></div>
+      <div class="intro-layout">
+        <div class="intro-statement reveal"><h2>MADE IN L.A.<br><em>PLAYED</em><br>EVERYWHERE<span class="orange-period">.</span></h2></div>
+        <div class="intro-aside reveal">
+          <span class="round-stamp">WEST<br>COAST<br>SOUL</span>
+          <p>From vinyl sleeves to unforgettable voices, Loma's story is full of rhythm. This is a playful digital take on the visuals of a defining soul era.</p>
+          <span class="tiny-caps">THE STORY CONTINUES BELOW</span>
+        </div>
+      </div>
+      <div class="film-window reveal" id="filmWindow">
+        <video id="bannerVideo" src="assets/banner-motion.mp4" poster="assets/banner-preview.jpg" muted autoplay loop playsinline preload="metadata" aria-label="Animated Loma Records Los Angeles banner"></video>
+      </div>
+      <div class="film-caption"><span>LOMA / MOVING IMAGE 001</span><span>ORIGINAL ANIMATION BY THE DESIGNER</span></div>
+    </section>
+
+    <section id="artists" class="artists-section section-shell">
+      <div class="section-meta reveal"><span class="meta-num">02 / ARTISTS</span><span class="meta-line"></span><span class="meta-last">THE PEOPLE BEHIND THE SOUND</span></div>
+      <div class="section-heading reveal">
+        <h2>THE <em>VOICES.</em></h2>
+        <p>Three artists. Three different sounds.<br>One unforgettable feeling. <span class="desktop-only">Hover, then tap to take a closer look.</span></p>
+      </div>
+      <div class="artist-grid">
+        <button type="button" class="artist-card reveal" data-artist="linda" aria-label="Learn about Linda Jones">
+          <span class="artist-index">ARTIST / 001</span>
+          <span class="artist-photo-wrap photo-linda"><img src="assets/linda-jones.webp" alt="Archive photograph of Linda Jones" ></span>
+          <span class="artist-foot"><span class="artist-name">LINDA<br>JONES</span></span>
+          <span class="artist-caption">HYPNOTIZED <i>—</i> 1967</span>
+        </button>
+        <button type="button" class="artist-card reveal" data-artist="lorraine" aria-label="Learn about Lorraine Ellison">
+          <span class="artist-index">ARTIST / 002</span>
+          <span class="artist-photo-wrap photo-lorraine"><img src="assets/lorraine-ellison.webp" alt="Archive publicity photograph of Lorraine Ellison" ></span>
+          <span class="artist-foot"><span class="artist-name">LORRAINE<br>ELLISON</span></span>
+          <span class="artist-caption">A VOICE THAT CUTS THROUGH</span>
+        </button>
+        <button type="button" class="artist-card reveal" data-artist="bobby" aria-label="Learn about Bobby Freeman">
+          <span class="artist-index">ARTIST / 003</span>
+          <span class="artist-photo-wrap photo-bobby"><img src="assets/bobby-freeman.webp" alt="Archive publicity photograph of Bobby Freeman" ></span>
+          <span class="artist-foot"><span class="artist-name">BOBBY<br>FREEMAN</span></span>
+          <span class="artist-caption">RHYTHM FROM THE BAY TO L.A.</span>
+        </button>
+      </div>
+      <div class="artist-bottom reveal"><span>THE ARCHIVE IS ALWAYS TURNING.</span><a href="#music">FLIP TO SIDE B</a></div>
+    </section>
+
+    <section id="music" class="music-section">
+      <div class="music-inner section-shell">
+        <div class="section-meta reveal"><span class="meta-num">03 / MUSIC</span><span class="meta-line"></span><span class="meta-last">FLIP THE RECORD</span></div>
+        <div class="music-layout">
+          <div class="music-copy reveal">
+            <span class="mini-overline">LOMA RECORDS / THE COLLECTION</span>
+            <h2>EVERY<br>GROOVE<br>HAS A <em>STORY.</em></h2>
+            <p>Pick a featured artist. Watch the record turn. The original songs belong to their artists — this is an interactive visual jukebox.</p>
+            <div class="track-picker" role="group" aria-label="Select a featured artist">
+              <button class="track-option active" type="button" data-track="linda" aria-pressed="true"><span>01</span><strong>LINDA JONES</strong></button>
+              <button class="track-option" type="button" data-track="lorraine" aria-pressed="false"><span>02</span><strong>LORRAINE ELLISON</strong></button>
+              <button class="track-option" type="button" data-track="bobby" aria-pressed="false"><span>03</span><strong>BOBBY FREEMAN</strong></button>
+            </div>
+          </div>
+          <div class="music-disc-stage reveal">
+            <div class="music-disc-halo"></div>
+            <img src="assets/loma-vinyl.webp" alt="Spinning vintage Loma Records vinyl" class="music-disc" id="musicDisc" loading="lazy">
+            <div class="music-label"><span>ON THE DECK / 01</span><strong id="selectedTrackName">LINDA JONES</strong><span id="selectedTrackInfo">HYPNOTIZED · 1967</span></div>
+            <span class="disc-side">SIDE A <span>●</span> VISUAL JUKEBOX</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="poster" class="poster-section section-shell">
+      <div class="section-meta reveal"><span class="meta-num">04 / LIVE POSTERS</span><span class="meta-line"></span><span class="meta-last">THE MOTION SERIES</span></div>
+      <div class="poster-header reveal">
+        <div><div class="poster-eyebrow"><span class="burst-small">✳</span> ON THE BILL / POSTER CONCEPT</div><h2>THREE SCREENS.<br><em>ONE RHYTHM.</em></h2></div>
+        <div class="poster-event"><span class="event-label">A FICTIONAL 1967 SOUL REVUE</span><strong>12—14<br>MAY '67</strong><span>LOS ANGELES / A VISUAL TRIBUTE</span></div>
+      </div>
+      <div class="poster-video-wrap reveal">
+        <video id="posterVideo" src="assets/poster-series.mp4" poster="assets/poster-preview.jpg" muted autoplay loop playsinline preload="metadata" aria-label="Three-panel animated Loma Records poster series"></video>
+        <span class="video-corner top-left"></span><span class="video-corner bottom-right"></span>
+      </div>
+      <div class="poster-bottom reveal"><div><strong>THE SOUND OF SOUL — MOTION POSTER SERIES</strong><span>USER-CREATED MOTION ART / 03 PANEL FORMAT</span></div></div>
+    </section>
+
+    <section id="shop" class="shop-section section-shell">
+      <div class="section-meta reveal"><span class="meta-num">05 / SHOP</span><span class="meta-line"></span><span class="meta-last">OBJECTS FOR SOUL LOVERS</span></div>
+      <div class="section-heading shop-header reveal"><h2>TAKE A LITTLE<br><em>SOUL HOME.</em></h2><p>Merchandise concepts inspired by the Loma identity. A playful showcase — not a live storefront.</p></div>
+      <div class="merch-layout reveal">
+        <div class="merch-card merch-case">
+          <span class="merch-index">CONCEPT / 001</span>
+          <div class="phone-shell"><div class="phone-cameras"><i></i><i></i><i></i></div><div class="phone-logo">LOMA<span>RECORDS</span></div><div class="phone-sun"></div><div class="phone-palms"><svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g fill="none" stroke="#1e1e1e" stroke-width="4" stroke-linecap="round"><path d="M53 136L59 51"/><path d="M94 137L91 75"/></g><g fill="#1e1e1e"><path d="M59 51C32 28 18 37 7 50 30 43 44 51 59 57 45 24 53 13 70 2 64 28 62 46 59 57 78 31 98 38 112 49 83 47 68 54 59 57 85 52 89 66 94 83 74 71 65 66 59 57 52 73 32 76 19 77 32 64 47 58 59 57Z"/><path d="M91 75C75 56 67 61 59 66 75 65 84 73 91 79 84 58 93 55 104 49 100 65 96 75 91 79 105 67 115 73 120 81 106 77 97 78 91 79 109 87 110 96 112 100 101 94 93 89 91 79Z"/></g></svg></div>
+          </div>
+          <div class="merch-desc"><strong>THE L.A. CASE</strong><span>PALMS / ORANGE / SOUL</span></div>
+        </div>
+        <div class="merch-card merch-shirt">
+          <span class="merch-index">CONCEPT / 002</span>
+          <div class="tee-mockup"><div class="tee-logo">LOMA<span>RECORDS</span></div><div class="tee-print"><span>THE SOUND</span><span>OF SOUL.</span><span class="tee-record"></span></div></div>
+          <div class="merch-desc"><strong>THE SOUL TEE</strong><span>CLASSIC CREAM / PRINT STUDY</span></div>
+        </div>
+      </div>
+      <p class="merch-fineprint reveal">✳ ALL PRODUCTS SHOWN ARE DESIGN CONCEPTS ONLY.</p>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-top"><span>KEEP IT SPINNING.</span><a href="#top">BACK TO TOP</a></div>
+      <div class="footer-main"><div class="footer-brand">LOMA<span>RECORDS</span></div><div class="footer-message">THE SOUND<br>NEVER <em>STOPS.</em></div></div>
+      <div class="footer-bottom"><span>AN INDEPENDENT STUDENT DESIGN CONCEPT / NOT AN OFFICIAL LOMA RECORDS SITE.</span><span>LOS ANGELES SOUL / 1964—1968</span></div>
+    </footer>
+  </main>
+
+  <dialog id="artistDialog" class="artist-dialog" aria-labelledby="dialogTitle">
+    <button type="button" id="dialogClose" class="dialog-close" aria-label="Close artist details">✕</button>
+    <div class="dialog-image"><img id="dialogPhoto" src="assets/linda-jones.webp" alt=""></div>
+    <div class="dialog-info"><span class="mini-overline">THE LOMA FILES / ARTIST PROFILE</span><h2 id="dialogTitle">LINDA JONES</h2><p id="dialogText"></p><p class="dialog-track" id="dialogTrack"></p><button type="button" class="dialog-back" id="dialogBack">BACK TO ARTISTS</button></div>
+  </dialog>
+
+</body>
+</html>
